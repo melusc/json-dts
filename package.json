@@ -20,7 +20,7 @@
 	"exports": {
 		".": "./dist/src/index.js"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.28.0",
 	"description": "Convert json to typescript dts",
 	"devDependencies": {
 		"@ava/typescript": "^7.0.0",
