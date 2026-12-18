@@ -20,19 +20,19 @@
 	"exports": {
 		".": "./dist/src/index.js"
 	},
-	"packageManager": "pnpm@12.26.0",
+	"packageManager": "pnpm@12.29.0",
 	"description": "Convert json to typescript dts",
 	"devDependencies": {
 		"@ava/typescript": "^7.0.0",
 		"@fast-check/ava": "^3.0.3",
 		"@lusc/clean-package": "^4.0.0",
-		"@lusc/eslint-config": "^22.0.0",
+		"@lusc/eslint-config": "^22.1.0",
 		"@lusc/tsconfig": "^8.0.0",
-		"@types/node": "^26.6.11",
+		"@types/node": "^26.6.12",
 		"ava": "^8.6.0",
-		"eslint": "^10.16.0",
-		"prettier": "^3.10.2",
-		"rimraf": "^6.1.4",
+		"eslint": "^10.17.0",
+		"prettier": "^3.10.3",
+		"rimraf": "^6.1.5",
 		"typescript": "^6.0.3"
 	},
 	"engines": {
